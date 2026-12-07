@@ -1,0 +1,80 @@
+{
+  "contribution_type": 41,
+  "portal": "https://portal.genlayer.foundation/submit-contribution/",
+  "ready_to_paste": {
+    "project_name": "SpecAlign",
+    "main_tag": "Intelligent Contracts",
+    "main_tag_note": "Best available topical label. Confirm the Portal dropdown before submitting; do not invent a missing option.",
+    "intro": "A Studionet oracle: validators fetch an official docs page and settle a product/API claim by consensus. The stored verdict is that result, not a claim matrix.",
+    "description": "SpecAlign settles product or API capability claims against official documentation on GenLayer.\n\nA case freezes a claim and an https docs page. Validators render that page, decide, and agree through gl.eq_principle.prompt_comparative. The contract stores only the agreed ALIGNED, MISALIGNED, or UNCLEAR verdict. It does not map claim wording or URLs to an outcome.\n\nStudionet 61999 contract 0x4C9B20Ac660dB05F53C24E353C82183A746e665d. Deploy 0x533601029dd3ac04630f5263ed9a30d29986a19a66a62fc83019a56ffa2aa084: FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nLive read-back: sa-1 SETTLED ALIGNED (0x0b1d0f5315c76240e1ab30ae64615acf79caaf0ceb2319166040ce68ee6bba3e). sa-2 SETTLED MISALIGNED (0x0c05f37f42e5096467d45b27ecdfd4e308cfed3cc9fc14f34813f956a4797361). Both writes FINALIZED, MAJORITY_AGREE, leader SUCCESS.\n\nNot a product endorsement. Repo ytao7420-cmyk/spec-align. Site https://spec-align.vercel.app.",
+    "website": "https://spec-align.vercel.app",
+    "github_repository": "https://github.com/ytao7420-cmyk/spec-align",
+    "how_to_steps": "1. Open https://spec-align.vercel.app anonymously. Confirm chain 61999 and contract 0x4C9B20Ac660dB05F53C24E353C82183A746e665d.\n2. Confirm live cases sa-1 (ALIGNED) and sa-2 (MISALIGNED) load from Studionet.\n3. Open the consensus write links and confirm FINALIZED / MAJORITY_AGREE.\n4. Open https://github.com/ytao7420-cmyk/spec-align and read contracts/spec_align.py: adjudicate uses web.render, exec_prompt, and prompt_comparative; the stored verdict comes from that agreed JSON.\n5. Reproduce tests: python3 -m unittest discover -s tests -p 'test_*.py' -v and npm test.",
+    "expected_verification_results": "The site returns HTTP 200 without a login wall, shows the live contract and both SETTLED verdicts from Studionet read-back, and the two adjudicate transactions are FINALIZED with MAJORITY_AGREE and leader SUCCESS. The contract source has no claim matrix.",
+    "contract_explorer": "https://explorer-studio.genlayer.com/address/0x4C9B20Ac660dB05F53C24E353C82183A746e665d"
+  },
+  "character_counts": {
+    "intro": {
+      "chars": 158,
+      "limit": 180,
+      "remaining": 22,
+      "within_limit": true
+    },
+    "description": {
+      "chars": 903,
+      "limit": 1000,
+      "remaining": 97,
+      "within_limit": true
+    },
+    "expected_verification_results": {
+      "chars": 254,
+      "limit": 500,
+      "remaining": 246,
+      "within_limit": true
+    }
+  },
+  "evidence": [
+    {
+      "kind": "GitHub Repository",
+      "url": "https://github.com/ytao7420-cmyk/spec-align"
+    },
+    {
+      "kind": "Website",
+      "url": "https://spec-align.vercel.app"
+    },
+    {
+      "kind": "Contract explorer",
+      "url": "https://explorer-studio.genlayer.com/address/0x4C9B20Ac660dB05F53C24E353C82183A746e665d"
+    }
+  ],
+  "onchain": {
+    "address": "0x4C9B20Ac660dB05F53C24E353C82183A746e665d",
+    "deployTx": "0x533601029dd3ac04630f5263ed9a30d29986a19a66a62fc83019a56ffa2aa084",
+    "cases": [
+      {
+        "id": "sa-1",
+        "openTx": "0x4770f1bc46ed57ede3c08d0cb52757f8df3be47db7f38b997a607bd87dd7505f",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x0b1d0f5315c76240e1ab30ae64615acf79caaf0ceb2319166040ce68ee6bba3e",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "ALIGNED",
+        "rationale": "The documentation explicitly describes an experimental free-threaded build in Python 3.13 referencing PEP 703, directly matching the claim."
+      },
+      {
+        "id": "sa-2",
+        "openTx": "0xb170342f8eef5f2540655893238b1a831f5d2c0703c205e849111bb28e149626",
+        "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "adjudicateTx": "0x0c05f37f42e5096467d45b27ecdfd4e308cfed3cc9fc14f34813f956a4797361",
+        "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+        "status": "SETTLED",
+        "verdict": "MISALIGNED",
+        "rationale": "The documentation says Python 3.13 has experimental free-threaded support, not a permanent GIL removal. It explicitly states that free-threaded builds can optionally run with the GIL enabled at runtime."
+      }
+    ]
+  },
+  "warnings": [
+    "Do not modify or resubmit Witnessboard, ReleaseProof, or git-escrow-court.",
+    "Confirm the GitHub repository is public on master/main before submitting."
+  ]
+}
