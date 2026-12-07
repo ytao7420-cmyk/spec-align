@@ -1,0 +1,45 @@
+{
+  "project": "SpecAlign",
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "contractAddress": "0x4C9B20Ac660dB05F53C24E353C82183A746e665d",
+  "deploymentTx": "0x533601029dd3ac04630f5263ed9a30d29986a19a66a62fc83019a56ffa2aa084",
+  "deploymentStatus": {
+    "statusName": "FINALIZED",
+    "result_name": "MAJORITY_AGREE",
+    "lifecycle": {
+      "state": "finalized",
+      "outcome": "accepted"
+    },
+    "leader_execution_result": "SUCCESS"
+  },
+  "deployer": "0xcd1DabF73cC80EDeE8BA664c34A5d636b6e407f9",
+  "contractSourceSha256": "d8efeffa072cd3a80c3da5d22a556b4ed69df93b127181b41e6622736c81c06e",
+  "verifiedAt": "2026-12-07 14:36:53 (Asia/Shanghai, UTC+8)",
+  "urlField": "docs_url",
+  "claimField": "claim",
+  "cases": [
+    {
+      "id": "sa-1",
+      "openTx": "0x4770f1bc46ed57ede3c08d0cb52757f8df3be47db7f38b997a607bd87dd7505f",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x0b1d0f5315c76240e1ab30ae64615acf79caaf0ceb2319166040ce68ee6bba3e",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "ALIGNED",
+      "rationale": "The documentation explicitly describes an experimental free-threaded build in Python 3.13 referencing PEP 703, directly matching the claim."
+    },
+    {
+      "id": "sa-2",
+      "openTx": "0xb170342f8eef5f2540655893238b1a831f5d2c0703c205e849111bb28e149626",
+      "openStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "adjudicateTx": "0x0c05f37f42e5096467d45b27ecdfd4e308cfed3cc9fc14f34813f956a4797361",
+      "adjudicateStatus": "FINALIZED / MAJORITY_AGREE / leader SUCCESS",
+      "status": "SETTLED",
+      "verdict": "MISALIGNED",
+      "rationale": "The documentation says Python 3.13 has experimental free-threaded support, not a permanent GIL removal. It explicitly states that free-threaded builds can optionally run with the GIL enabled at runtime."
+    }
+  ]
+}

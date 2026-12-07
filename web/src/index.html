@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SpecAlign — GenLayer Studionet oracle</title>
+    <meta name="description" content="A Studionet oracle: validators fetch an official docs page and settle whether a product/API claim is ALIGNED, MISALIGNED, or UNCLEAR by consensus. The stored verdict is that result, not a claim matrix." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%230e1a14' width='32' height='32' rx='6'/%3E%3Cpath fill='%23d4a056' d='M8 8h16v3H8zm0 6h10v2H8zm0 5h16v2H8z'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <header class="hero">
+        <p class="eyebrow">GenLayer Studionet · chain 61999</p>
+        <h1>SpecAlign</h1>
+        <p class="lede">A Studionet oracle: validators fetch an official docs page and settle whether a product/API claim is ALIGNED, MISALIGNED, or UNCLEAR by consensus. The stored verdict is that result, not a claim matrix.</p>
+        <p class="disclaimer">This is an evidence reading of public docs, not a product endorsement.</p>
+      </header>
+      <section class="status-row" aria-label="Live deployment">
+        <article>
+          <h2>Live contract</h2>
+          <p id="contract-address" class="mono">Loading…</p>
+          <p id="deploy-tx" class="meta"></p>
+        </article>
+        <article>
+          <h2>On-chain owner</h2>
+          <p id="owner-address" class="mono">Reading Studionet…</p>
+          <p id="case-count" class="meta"></p>
+        </article>
+        <article>
+          <h2>Network</h2>
+          <p class="mono">studionet · 61999</p>
+          <p class="meta"><a id="explorer-link" href="https://explorer-studio.genlayer.com" rel="noopener">Explorer</a> · RPC <span class="mono">studio.genlayer.com/api</span></p>
+        </article>
+      </section>
+      <section>
+        <div class="section-head">
+          <h2>Settled cases</h2>
+          <p>Live read-back from the deployed contract. The stored verdict is the validator consensus result via <code>gl.eq_principle.prompt_comparative</code>.</p>
+        </div>
+        <div id="case-list" class="cases"><p class="meta">Loading live state…</p></div>
+      </section>
+      <footer class="footer">
+        <p>Anonymous read-only site. No wallet connect. Source on GitHub under ytao7420-cmyk.</p>
+      </footer>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

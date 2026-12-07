@@ -1,0 +1,1 @@
+genlayer-js is a Node dependency; Python tests use the local fake_genlayer stub.

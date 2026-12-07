@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-12-07 14:36:53 (Asia/Shanghai, UTC+8)",
+  "contractAddress": "0x4C9B20Ac660dB05F53C24E353C82183A746e665d",
+  "chainId": 61999,
+  "cases": {
+    "sa-1": {
+      "status": "SETTLED",
+      "verdict": "ALIGNED",
+      "adjudicateTx": "0x0b1d0f5315c76240e1ab30ae64615acf79caaf0ceb2319166040ce68ee6bba3e"
+    },
+    "sa-2": {
+      "status": "SETTLED",
+      "verdict": "MISALIGNED",
+      "adjudicateTx": "0x0c05f37f42e5096467d45b27ecdfd4e308cfed3cc9fc14f34813f956a4797361"
+    }
+  }
+}
